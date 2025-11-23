@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Unified Trading Bot Dashboard</title>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <style>
+        body { font-family: Arial, sans-serif; margin: 20px; background: #f5f5f5; }
+        .container { max-width: 1200px; margin: 0 auto; }
+        .header { text-align: center; margin-bottom: 30px; }
+        .card { background: white; padding: 20px; margin: 10px; border-radius: 8px; box-shadow: 0 2px 4px rgba(0,0,0,0.1); }
+        .status-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+        .status-running { color: #28a745; font-weight: bold; }
+        .status-stopped { color: #dc3545; font-weight: bold; }
+        .balance { font-size: 1.5em; font-weight: bold; color: #007bff; }
+        .button { padding: 10px 20px; margin: 5px; border: none; border-radius: 4px; cursor: pointer; }
+        .btn-start { background: #28a745; color: white; }
+        .btn-stop { background: #dc3545; color: white; }
+        .btn-action { background: #007bff; color: white; }
+        .refresh { margin-bottom: 20px; }
+        .progress { margin: 10px 0; }
+        .progress-bar { background: #e9ecef; height: 20px; border-radius: 10px; overflow: hidden; }
+        .progress-fill { background: #28a745; height: 100%; transition: width 0.3s; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>🚀 Unified Trading Bot Dashboard</h1>
+            <p>Oanda Forex + Kraken Crypto Doubling Strategy</p>
+            <button class="button btn-action" onclick="refreshData()">🔄 Refresh</button>
+        </div>
+
+        <div class="status-grid">
+            <!-- Oanda Status -->
+            <div class="card">
+                <h2>💱 Oanda Forex Bot</h2>
+                <div id="oanda-status">
+                    <p>Status: <span id="oanda-running" class="status-stopped">Loading...</span></p>
+                    <p>Balance: <span id="oanda-balance" class="balance">€0.00</span></p>
+                    <p>Daily P&L: <span id="oanda-pnl">€0.00</span></p>
+                    <p>Trades Today: <span id="oanda-trades">0</span></p>
+                    <p>Active Positions: <span id="oanda-positions">0</span></p>
+                </div>
+                <div>
+                    <button class="button btn-start" onclick="startOanda()">▶️ Start Oanda</button>
+                    <button class="button btn-stop" onclick="stopOanda()">⏹️ Stop Oanda</button>
+                </div>
+            </div>
+
+            <!-- Kraken Status -->
+            <div class="card">
+                <h2>🐙 Kraken Crypto Bot</h2>
+                <div id="kraken-status">
+                    <p>Status: <span id="kraken-running" class="status-stopped">Loading...</span></p>
+                    <p>Total Value: <span id="kraken-total" class="balance">€0.00</span></p>
+                    <p>EUR Cash: <span id="kraken-eur">€0.00</span></p>
+                    <p>XLM Value: <span id="kraken-xlm">€0.00</span></p>
+                    <p>XLM Amount: <span id="kraken-xlm-amount">0</span></p>
+                    <p>XLM Liquidated: <span id="kraken-xlm-liquidated">No</span></p>
+                </div>
+                <div>
+                    <button class="button btn-start" onclick="startKraken()">▶️ Start Kraken</button>
+                    <button class="button btn-stop" onclick="stopKraken()">⏹️ Stop Kraken</button>
+                    <button class="button btn-action" onclick="liquidateXLM()">💰 Liquidate XLM</button>
+                    <button class="button btn-action" onclick="triggerKrakenTrades()">🚀 Execute Trades</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Doubling Progress -->
+        <div class="card">
+            <h2>📈 Kraken Doubling Challenge Progress</h2>
+            <div id="doubling-progress">
+                <p>Starting Value: <span id="start-value">€84.58</span></p>
+                <p>Current Value: <span id="current-value" class="balance">€0.00</span></p>
+                <p>Target Value: <span id="target-value">€169.16</span></p>
+                <div class="progress">
+                    <div class="progress-bar">
+                        <div class="progress-fill" id="progress-fill" style="width: 0%"></div>
+                    </div>
+                </div>
+                <p>Progress: <span id="progress-percent">0%</span> towards doubling goal</p>
+            </div>
+        </div>
+
+        <!-- Combined Controls -->
+        <div class="card">
+            <h2>🎛️ Combined Controls</h2>
+            <button class="button btn-start" onclick="startBoth()">▶️ Start Both Bots</button>
+            <button class="button btn-stop" onclick="stopBoth()">⏹️ Stop Both Bots</button>
+            <button class="button btn-action" onclick="viewConfig()">⚙️ View Config</button>
+        </div>
+
+        <!-- Logs -->
+        <div class="card">
+            <h2>📋 Recent Activity</h2>
+            <div id="activity-log" style="height: 200px; overflow-y: scroll; background: #f8f9fa; padding: 10px; border-radius: 4px;">
+                <p>Dashboard loaded. Fetching status...</p>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        let startValue = 84.58;
+        let targetValue = 169.16;
+
+        function addLog(message) {
+            const log = document.getElementById('activity-log');
+            const time = new Date().toLocaleTimeString();
+            log.innerHTML += `<p>[${time}] ${message}</p>`;
+            log.scrollTop = log.scrollHeight;
+        }
+
+        function refreshData() {
+            addLog('Refreshing data...');
+            
+            fetch('/status')
+                .then(response => response.json())
+                .then(data => {
+                    updateOandaStatus(data.oanda);
+                    updateKrakenStatus(data.kraken);
+                    updateDoublingProgress(data.kraken.summary);
+                    addLog('Data refreshed successfully');
+                })
+                .catch(error => {
+                    addLog('Error refreshing data: ' + error);
+                });
+        }
+
+        function updateOandaStatus(oanda) {
+            document.getElementById('oanda-running').textContent = oanda.running ? 'Running' : 'Stopped';
+            document.getElementById('oanda-running').className = oanda.running ? 'status-running' : 'status-stopped';
+            
+            if (oanda.summary) {
+                document.getElementById('oanda-pnl').textContent = `€${oanda.summary.total_profit || 0}`;
+                document.getElementById('oanda-trades').textContent = oanda.summary.trade_count || 0;
+            }
+            
+            document.getElementById('oanda-positions').textContent = oanda.active_positions || 0;
+        }
+
+        function updateKrakenStatus(kraken) {
+            document.getElementById('kraken-running').textContent = kraken.running ? 'Running' : 'Stopped';
+            document.getElementById('kraken-running').className = kraken.running ? 'status-running' : 'status-stopped';
+            
+            if (kraken.summary) {
+                document.getElementById('kraken-total').textContent = `€${kraken.summary.total_value?.toFixed(2) || '0.00'}`;
+                document.getElementById('kraken-eur').textContent = `€${kraken.summary.eur_cash?.toFixed(2) || '0.00'}`;
+                document.getElementById('kraken-xlm').textContent = `€${kraken.summary.xlm_value?.toFixed(2) || '0.00'}`;
+                document.getElementById('kraken-xlm-amount').textContent = `${kraken.summary.xlm_amount?.toFixed(2) || '0'} XLM`;
+            }
+            
+            document.getElementById('kraken-xlm-liquidated').textContent = kraken.xlm_liquidated ? 'Yes' : 'No';
+        }
+
+        function updateDoublingProgress(summary) {
+            if (summary && summary.total_value) {
+                const currentValue = summary.total_value;
+                const progress = ((currentValue - startValue) / (targetValue - startValue)) * 100;
+                const progressClamped = Math.max(0, Math.min(100, progress));
+                
+                document.getElementById('current-value').textContent = `€${currentValue.toFixed(2)}`;
+                document.getElementById('progress-fill').style.width = `${progressClamped}%`;
+                document.getElementById('progress-percent').textContent = `${progressClamped.toFixed(1)}%`;
+            }
+        }
+
+        function startBoth() {
+            addLog('Starting both bots...');
+            fetch('/start', { method: 'POST' })
+                .then(response => response.json())
+                .then(data => {
+                    addLog(data.message || data.error);
+                    setTimeout(refreshData, 2000);
+                });
+        }
+
+        function stopBoth() {
+            addLog('Stopping both bots...');
+            fetch('/stop', { method: 'POST' })
+                .then(response => response.json())
+                .then(data => {
+                    addLog(data.message);
+                    setTimeout(refreshData, 1000);
+                });
+        }
+
+        function startOanda() {
+            addLog('Starting Oanda bot...');
+            fetch('/start/oanda', { method: 'POST' })
+                .then(response => response.json())
+                .then(data => {
+                    addLog(data.message || data.error);
+                    setTimeout(refreshData, 2000);
+                });
+        }
+
+        function stopOanda() {
+            addLog('Stopping Oanda bot...');
+            fetch('/stop/oanda', { method: 'POST' })
+                .then(response => response.json())
+                .then(data => {
+                    addLog(data.message);
+                    setTimeout(refreshData, 1000);
+                });
+        }
+
+        function startKraken() {
+            addLog('Starting Kraken bot...');
+            fetch('/start/kraken', { method: 'POST' })
+                .then(response => response.json())
+                .then(data => {
+                    addLog(data.message || data.error);
+                    setTimeout(refreshData, 2000);
+                });
+        }
+
+        function stopKraken() {
+            addLog('Stopping Kraken bot...');
+            fetch('/stop/kraken', { method: 'POST' })
+                .then(response => response.json())
+                .then(data => {
+                    addLog(data.message);
+                    setTimeout(refreshData, 1000);
+                });
+        }
+
+        function liquidateXLM() {
+            if (confirm('Are you sure you want to liquidate all XLM holdings?')) {
+                addLog('Liquidating XLM...');
+                fetch('/liquidate/xlm', { method: 'POST' })
+                    .then(response => response.json())
+                    .then(data => {
+                        addLog(data.message || data.error);
+                        setTimeout(refreshData, 5000);
+                    });
+            }
+        }
+
+        function triggerKrakenTrades() {
+            addLog('Triggering Kraken aggressive trades...');
+            fetch('/trade/kraken', { method: 'POST' })
+                .then(response => response.json())
+                .then(data => {
+                    if (data.trades) {
+                        addLog(`✅ ${data.trades.length} trades executed!`);
+                        data.trades.forEach(trade => {
+                            addLog(`   ${trade.pair}: €${trade.allocation.toFixed(2)} - ${trade.strategy}`);
+                        });
+                    } else {
+                        addLog(data.message || data.error);
+                    }
+                    setTimeout(refreshData, 3000);
+                })
+                .catch(error => {
+                    addLog('Error: ' + error);
+                });
+        }
+
+        function viewConfig() {
+            fetch('/config')
+                .then(response => response.json())
+                .then(data => {
+                    alert(JSON.stringify(data, null, 2));
+                });
+        }
+
+        // Auto-refresh every 30 seconds
+        setInterval(refreshData, 30000);
+
+        // Initial load
+        refreshData();
+    </script>
+</body>
+</html>
