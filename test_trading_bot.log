@@ -1,0 +1,128 @@
+2025-11-26 19:00:37 - trading_bot - INFO - ✓ Logging configured: console=INFO, file=DEBUG
+2025-11-26 19:00:37 - trading_bot - INFO -   Log file: test_trading_bot.log
+2025-11-26 19:00:37 - trading_bot - INFO - ✓ Configuration loaded successfully
+2025-11-26 19:00:37 - trading_bot - INFO - Initializing trading bot components...
+2025-11-26 19:00:37 - trading_bot - INFO - 1/5 Initializing API client...
+2025-11-26 19:00:37 - src.api.kraken_futures_client - INFO - Initialized Kraken Futures client with base URL: https://futures.kraken.com
+2025-11-26 19:00:37 - trading_bot - INFO - ✓ API client initialized
+2025-11-26 19:00:37 - trading_bot - INFO - 2/5 Initializing Position Manager...
+2025-11-26 19:00:37 - src.position.position_manager - INFO - PositionManager initialized
+2025-11-26 19:00:37 - trading_bot - INFO - ✓ Position Manager initialized
+2025-11-26 19:00:37 - trading_bot - INFO - 3/5 Initializing Risk Manager...
+2025-11-26 19:00:37 - src.risk.risk_manager - INFO - RiskManager initialized with config: <Mock name='ConfigManager().load_config().risk' id='4351673744'>
+2025-11-26 19:00:37 - trading_bot - INFO - ✓ Risk Manager initialized
+2025-11-26 19:00:37 - trading_bot - INFO - 4/5 Initializing SL/TP Manager...
+2025-11-26 19:00:37 - src.risk.sl_tp_manager - INFO - Initialized SL/TP Manager: SL=5.0%, TP=10.0%
+2025-11-26 19:00:37 - trading_bot - INFO - ✓ SL/TP Manager initialized
+2025-11-26 19:00:37 - trading_bot - INFO - 5/5 Trading Strategy will be initialized after startup validation
+2025-11-26 19:00:37 - trading_bot - INFO - ✓ All components initialized successfully
+2025-11-26 19:00:37 - trading_bot - INFO - ================================================================================
+2025-11-26 19:00:37 - trading_bot - INFO - Kraken Derivatives Trading Bot - Initializing
+2025-11-26 19:00:37 - trading_bot - INFO - ================================================================================
+2025-11-26 19:00:37 - trading_bot - INFO - ✓ Logging configured: console=INFO, file=DEBUG
+2025-11-26 19:00:37 - trading_bot - INFO -   Log file: test_trading_bot.log
+2025-11-26 19:00:37 - trading_bot - INFO - ✓ Configuration loaded successfully
+2025-11-26 19:00:37 - trading_bot - INFO - Initializing trading bot components...
+2025-11-26 19:00:37 - trading_bot - INFO - 1/5 Initializing API client...
+2025-11-26 19:00:37 - src.api.kraken_futures_client - INFO - Initialized Kraken Futures client with base URL: https://futures.kraken.com
+2025-11-26 19:00:37 - trading_bot - INFO - ✓ API client initialized
+2025-11-26 19:00:37 - trading_bot - INFO - 2/5 Initializing Position Manager...
+2025-11-26 19:00:37 - src.position.position_manager - INFO - PositionManager initialized
+2025-11-26 19:00:37 - trading_bot - INFO - ✓ Position Manager initialized
+2025-11-26 19:00:37 - trading_bot - INFO - 3/5 Initializing Risk Manager...
+2025-11-26 19:00:37 - src.risk.risk_manager - INFO - RiskManager initialized with config: <Mock name='ConfigManager().load_config().risk' id='4351681808'>
+2025-11-26 19:00:37 - trading_bot - INFO - ✓ Risk Manager initialized
+2025-11-26 19:00:37 - trading_bot - INFO - 4/5 Initializing SL/TP Manager...
+2025-11-26 19:00:37 - src.risk.sl_tp_manager - INFO - Initialized SL/TP Manager: SL=5.0%, TP=10.0%
+2025-11-26 19:00:37 - trading_bot - INFO - ✓ SL/TP Manager initialized
+2025-11-26 19:00:37 - trading_bot - INFO - 5/5 Trading Strategy will be initialized after startup validation
+2025-11-26 19:00:37 - trading_bot - INFO - ✓ All components initialized successfully
+2025-11-26 19:00:37 - trading_bot - INFO - ================================================================================
+2025-11-26 19:00:37 - trading_bot - INFO - Starting up trading bot - Running validation sequence
+2025-11-26 19:00:37 - trading_bot - INFO - ================================================================================
+2025-11-26 19:00:37 - trading_bot - INFO - Step 1/5: Authenticating with Kraken Futures API...
+2025-11-26 19:00:37 - trading_bot - INFO - ✓ Authentication successful
+2025-11-26 19:00:37 - trading_bot - INFO - Step 2/5: Verifying API key permissions...
+2025-11-26 19:00:37 - trading_bot - INFO - ✓ API key permissions verified (no withdrawal access)
+2025-11-26 19:00:37 - trading_bot - INFO - Step 3/5: Validating Bitcoin derivative contract...
+2025-11-26 19:00:37 - trading_bot - INFO - ✓ Bitcoin contract validated: PI_XBTUSD
+2025-11-26 19:00:37 - trading_bot - INFO - Step 4/5: Querying maximum leverage...
+2025-11-26 19:00:37 - trading_bot - INFO - ✓ Maximum leverage: 50x
+2025-11-26 19:00:37 - trading_bot - INFO - Step 5/5: Initializing trading strategy...
+2025-11-26 19:00:37 - src.strategy.trading_strategy - INFO - Initialized TradingStrategy for PI_XBTUSD with 50x leverage
+2025-11-26 19:00:37 - trading_bot - INFO - ✓ Trading strategy initialized
+2025-11-26 19:00:37 - trading_bot - INFO - ================================================================================
+2025-11-26 19:00:37 - trading_bot - INFO - ✓ Startup validation complete - Bot ready to trade
+2025-11-26 19:00:37 - trading_bot - INFO - ================================================================================
+2025-11-26 19:00:37 - trading_bot - INFO - ================================================================================
+2025-11-26 19:00:37 - trading_bot - INFO - Kraken Derivatives Trading Bot - Initializing
+2025-11-26 19:00:37 - trading_bot - INFO - ================================================================================
+2025-11-26 19:00:37 - trading_bot - INFO - ✓ Logging configured: console=INFO, file=DEBUG
+2025-11-26 19:00:37 - trading_bot - INFO -   Log file: test_trading_bot.log
+2025-11-26 19:00:37 - trading_bot - INFO - ✓ Configuration loaded successfully
+2025-11-26 19:00:37 - trading_bot - INFO - Initializing trading bot components...
+2025-11-26 19:00:37 - trading_bot - INFO - 1/5 Initializing API client...
+2025-11-26 19:00:37 - src.api.kraken_futures_client - INFO - Initialized Kraken Futures client with base URL: https://futures.kraken.com
+2025-11-26 19:00:37 - trading_bot - INFO - ✓ API client initialized
+2025-11-26 19:00:37 - trading_bot - INFO - 2/5 Initializing Position Manager...
+2025-11-26 19:00:37 - src.position.position_manager - INFO - PositionManager initialized
+2025-11-26 19:00:37 - trading_bot - INFO - ✓ Position Manager initialized
+2025-11-26 19:00:37 - trading_bot - INFO - 3/5 Initializing Risk Manager...
+2025-11-26 19:00:37 - src.risk.risk_manager - INFO - RiskManager initialized with config: <Mock name='ConfigManager().load_config().risk' id='4351675088'>
+2025-11-26 19:00:37 - trading_bot - INFO - ✓ Risk Manager initialized
+2025-11-26 19:00:37 - trading_bot - INFO - 4/5 Initializing SL/TP Manager...
+2025-11-26 19:00:37 - trading_bot - ERROR - ✗ Component initialization failed: unsupported operand type(s) for *: 'Mock' and 'int'
+2025-11-26 19:00:37 - trading_bot - INFO - ================================================================================
+2025-11-26 19:00:37 - trading_bot - INFO - Kraken Derivatives Trading Bot - Initializing
+2025-11-26 19:00:37 - trading_bot - INFO - ================================================================================
+2025-11-26 19:00:37 - trading_bot - INFO - ✓ Logging configured: console=INFO, file=DEBUG
+2025-11-26 19:00:37 - trading_bot - INFO -   Log file: test_trading_bot.log
+2025-11-26 19:00:37 - trading_bot - INFO - ✓ Configuration loaded successfully
+2025-11-26 19:00:37 - trading_bot - INFO - Initializing trading bot components...
+2025-11-26 19:00:37 - trading_bot - INFO - 1/5 Initializing API client...
+2025-11-26 19:00:37 - src.api.kraken_futures_client - INFO - Initialized Kraken Futures client with base URL: https://futures.kraken.com
+2025-11-26 19:00:37 - trading_bot - INFO - ✓ API client initialized
+2025-11-26 19:00:37 - trading_bot - INFO - 2/5 Initializing Position Manager...
+2025-11-26 19:00:37 - src.position.position_manager - INFO - PositionManager initialized
+2025-11-26 19:00:37 - trading_bot - INFO - ✓ Position Manager initialized
+2025-11-26 19:00:37 - trading_bot - INFO - 3/5 Initializing Risk Manager...
+2025-11-26 19:00:37 - src.risk.risk_manager - INFO - RiskManager initialized with config: <Mock name='ConfigManager().load_config().risk' id='4351673408'>
+2025-11-26 19:00:37 - trading_bot - INFO - ✓ Risk Manager initialized
+2025-11-26 19:00:37 - trading_bot - INFO - 4/5 Initializing SL/TP Manager...
+2025-11-26 19:00:37 - trading_bot - ERROR - ✗ Component initialization failed: unsupported operand type(s) for *: 'Mock' and 'int'
+2025-11-26 19:00:37 - trading_bot - INFO - ================================================================================
+2025-11-26 19:00:37 - trading_bot - INFO - Kraken Derivatives Trading Bot - Initializing
+2025-11-26 19:00:37 - trading_bot - INFO - ================================================================================
+2025-11-26 19:00:37 - trading_bot - INFO - ✓ Logging configured: console=INFO, file=DEBUG
+2025-11-26 19:00:37 - trading_bot - INFO -   Log file: test_trading_bot.log
+2025-11-26 19:00:37 - trading_bot - INFO - ✓ Configuration loaded successfully
+2025-11-26 19:00:37 - trading_bot - INFO - Initializing trading bot components...
+2025-11-26 19:00:37 - trading_bot - INFO - 1/5 Initializing API client...
+2025-11-26 19:00:37 - src.api.kraken_futures_client - INFO - Initialized Kraken Futures client with base URL: https://futures.kraken.com
+2025-11-26 19:00:37 - trading_bot - INFO - ✓ API client initialized
+2025-11-26 19:00:37 - trading_bot - INFO - 2/5 Initializing Position Manager...
+2025-11-26 19:00:37 - src.position.position_manager - INFO - PositionManager initialized
+2025-11-26 19:00:37 - trading_bot - INFO - ✓ Position Manager initialized
+2025-11-26 19:00:37 - trading_bot - INFO - 3/5 Initializing Risk Manager...
+2025-11-26 19:00:37 - src.risk.risk_manager - INFO - RiskManager initialized with config: <Mock name='ConfigManager().load_config().risk' id='4351682144'>
+2025-11-26 19:00:37 - trading_bot - INFO - ✓ Risk Manager initialized
+2025-11-26 19:00:37 - trading_bot - INFO - 4/5 Initializing SL/TP Manager...
+2025-11-26 19:00:37 - trading_bot - ERROR - ✗ Component initialization failed: unsupported operand type(s) for *: 'Mock' and 'int'
+2025-11-26 19:00:37 - trading_bot - INFO - ================================================================================
+2025-11-26 19:00:37 - trading_bot - INFO - Kraken Derivatives Trading Bot - Initializing
+2025-11-26 19:00:37 - trading_bot - INFO - ================================================================================
+2025-11-26 19:00:37 - trading_bot - INFO - ✓ Logging configured: console=INFO, file=DEBUG
+2025-11-26 19:00:37 - trading_bot - INFO -   Log file: test_trading_bot.log
+2025-11-26 19:00:37 - trading_bot - INFO - ✓ Configuration loaded successfully
+2025-11-26 19:00:37 - trading_bot - INFO - Initializing trading bot components...
+2025-11-26 19:00:37 - trading_bot - INFO - 1/5 Initializing API client...
+2025-11-26 19:00:37 - src.api.kraken_futures_client - INFO - Initialized Kraken Futures client with base URL: https://futures.kraken.com
+2025-11-26 19:00:37 - trading_bot - INFO - ✓ API client initialized
+2025-11-26 19:00:37 - trading_bot - INFO - 2/5 Initializing Position Manager...
+2025-11-26 19:00:37 - src.position.position_manager - INFO - PositionManager initialized
+2025-11-26 19:00:37 - trading_bot - INFO - ✓ Position Manager initialized
+2025-11-26 19:00:37 - trading_bot - INFO - 3/5 Initializing Risk Manager...
+2025-11-26 19:00:37 - src.risk.risk_manager - INFO - RiskManager initialized with config: <Mock name='ConfigManager().load_config().risk' id='4351684496'>
+2025-11-26 19:00:37 - trading_bot - INFO - ✓ Risk Manager initialized
+2025-11-26 19:00:37 - trading_bot - INFO - 4/5 Initializing SL/TP Manager...
+2025-11-26 19:00:37 - trading_bot - ERROR - ✗ Component initialization failed: unsupported operand type(s) for *: 'Mock' and 'int'

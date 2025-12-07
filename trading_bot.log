@@ -1,0 +1,714 @@
+2025-10-29 18:31:10,719 - INFO - Starting trading bot loop...
+2025-10-29 18:36:57,044 - INFO - Starting trading bot loop...
+2025-10-29 18:36:57,044 - INFO - Trading bot started successfully
+2025-10-29 18:38:48,018 - INFO - Starting trading bot loop...
+2025-10-29 18:38:48,018 - INFO - Trading bot started successfully
+2025-10-29 18:38:48,876 - INFO - Account connected. Balance: €3127.70
+2025-10-29 18:38:48,877 - INFO - Starting trading cycle...
+2025-10-29 18:38:51,496 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:8080
+ * Running on http://10.76.38.227:8080
+2025-10-29 18:38:51,498 - INFO - [33mPress CTRL+C to quit[0m
+2025-10-29 18:38:52,077 - INFO - No trading opportunities found
+2025-10-29 18:38:52,077 - INFO - Daily Progress: €0.00/100.00 (0.0%) - 10 trades remaining
+2025-10-29 18:40:07,145 - INFO - 127.0.0.1 - - [29/Oct/2025 18:40:07] "[33mGET / HTTP/1.1[0m" 404 -
+2025-10-29 18:40:07,414 - INFO - 127.0.0.1 - - [29/Oct/2025 18:40:07] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2025-10-29 18:40:19,974 - INFO - 127.0.0.1 - - [29/Oct/2025 18:40:19] "GET /status HTTP/1.1" 200 -
+2025-10-29 18:43:53,121 - INFO - Starting trading cycle...
+2025-10-29 18:43:54,691 - INFO - No trading opportunities found
+2025-10-29 18:43:54,692 - INFO - Daily Progress: €0.00/100.00 (0.0%) - 10 trades remaining
+2025-10-29 18:45:56,299 - INFO - Starting trading bot loop...
+2025-10-29 18:45:56,299 - INFO - Trading bot started successfully
+2025-10-29 18:45:56,665 - INFO - Account connected. Balance: €3127.70
+2025-10-29 18:45:56,665 - INFO - Starting trading cycle...
+2025-10-29 18:45:58,422 - INFO - No trading opportunities found
+2025-10-29 18:45:58,422 - INFO - Daily Progress: €0.00/100.00 (0.0%) - 10 trades remaining
+2025-10-29 18:45:59,291 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:8080
+ * Running on http://10.76.38.227:8080
+2025-10-29 18:45:59,291 - INFO - [33mPress CTRL+C to quit[0m
+2025-10-29 18:47:39,321 - INFO - 127.0.0.1 - - [29/Oct/2025 18:47:39] "GET /status HTTP/1.1" 200 -
+2025-10-29 18:47:41,300 - INFO - 127.0.0.1 - - [29/Oct/2025 18:47:41] "GET /status HTTP/1.1" 200 -
+2025-10-29 18:47:48,815 - INFO - 127.0.0.1 - - [29/Oct/2025 18:47:48] "GET /status HTTP/1.1" 200 -
+2025-10-29 18:50:59,432 - INFO - Starting trading cycle...
+2025-10-29 18:51:01,238 - INFO - No trading opportunities found
+2025-10-29 18:51:01,238 - INFO - Daily Progress: €0.00/100.00 (0.0%) - 10 trades remaining
+2025-10-29 18:56:02,300 - INFO - Starting trading cycle...
+2025-10-29 18:56:05,751 - INFO - No trading opportunities found
+2025-10-29 18:56:05,751 - INFO - Daily Progress: €0.00/100.00 (0.0%) - 10 trades remaining
+2025-10-29 19:01:06,743 - INFO - Starting trading cycle...
+2025-10-29 19:01:08,436 - INFO - No trading opportunities found
+2025-10-29 19:01:08,436 - INFO - Daily Progress: €0.00/100.00 (0.0%) - 10 trades remaining
+2025-10-29 19:06:09,487 - INFO - Starting trading cycle...
+2025-10-29 19:06:11,101 - INFO - No trading opportunities found
+2025-10-29 19:06:11,101 - INFO - Daily Progress: €0.00/100.00 (0.0%) - 10 trades remaining
+2025-10-29 19:11:12,136 - INFO - Starting trading cycle...
+2025-10-29 19:11:13,866 - INFO - No trading opportunities found
+2025-10-29 19:11:13,867 - INFO - Daily Progress: €0.00/100.00 (0.0%) - 10 trades remaining
+2025-10-29 19:16:14,919 - INFO - Starting trading cycle...
+2025-10-29 19:16:18,018 - INFO - No trading opportunities found
+2025-10-29 19:16:18,018 - INFO - Daily Progress: €0.00/100.00 (0.0%) - 10 trades remaining
+2025-10-29 19:21:19,076 - INFO - Starting trading cycle...
+2025-10-29 19:21:21,271 - INFO - No trading opportunities found
+2025-10-29 19:21:21,272 - INFO - Daily Progress: €0.00/100.00 (0.0%) - 10 trades remaining
+2025-10-29 19:26:22,272 - INFO - Starting trading cycle...
+2025-10-29 19:26:24,092 - INFO - No trading opportunities found
+2025-10-29 19:26:24,093 - INFO - Daily Progress: €0.00/100.00 (0.0%) - 10 trades remaining
+2025-10-29 19:31:26,212 - INFO - Starting trading cycle...
+2025-10-29 19:31:28,582 - INFO - No trading opportunities found
+2025-10-29 19:31:28,583 - INFO - Daily Progress: €0.00/100.00 (0.0%) - 10 trades remaining
+2025-10-29 19:36:29,614 - INFO - Starting trading cycle...
+2025-10-29 19:36:31,461 - INFO - No trading opportunities found
+2025-10-29 19:36:31,462 - INFO - Daily Progress: €0.00/100.00 (0.0%) - 10 trades remaining
+2025-10-29 19:41:32,465 - INFO - Starting trading cycle...
+2025-10-29 19:41:35,237 - INFO - No trading opportunities found
+2025-10-29 19:41:35,238 - INFO - Daily Progress: €0.00/100.00 (0.0%) - 10 trades remaining
+2025-10-29 19:46:36,217 - INFO - Starting trading cycle...
+2025-10-29 19:46:38,421 - INFO - No trading opportunities found
+2025-10-29 19:46:38,421 - INFO - Daily Progress: €0.00/100.00 (0.0%) - 10 trades remaining
+2025-10-29 19:50:35,784 - INFO - 🚀 Starting Unified Trading Bot Web Interface
+2025-10-29 19:50:35,784 - INFO -    Oanda: Forex Trading
+2025-10-29 19:50:35,785 - INFO -    Kraken: Crypto Doubling Strategy
+2025-10-29 19:50:35,785 - INFO - Starting Oanda forex bot loop...
+2025-10-29 19:50:35,785 - INFO - Oanda bot started successfully
+2025-10-29 19:50:35,786 - INFO - Starting Kraken crypto doubling bot loop...
+2025-10-29 19:50:35,786 - INFO - Kraken bot started successfully
+2025-10-29 19:50:35,786 - INFO - Both trading bots started successfully
+2025-10-29 19:50:48,922 - INFO - 🚀 Starting Unified Trading Bot Web Interface
+2025-10-29 19:50:48,923 - INFO -    Oanda: Forex Trading
+2025-10-29 19:50:48,923 - INFO -    Kraken: Crypto Doubling Strategy
+2025-10-29 19:50:48,923 - INFO - Starting Oanda forex bot loop...
+2025-10-29 19:50:48,923 - INFO - Oanda bot started successfully
+2025-10-29 19:50:48,924 - INFO - Starting Kraken crypto doubling bot loop...
+2025-10-29 19:50:48,924 - INFO - Kraken bot started successfully
+2025-10-29 19:50:48,924 - INFO - Both trading bots started successfully
+2025-10-29 19:52:11,296 - INFO - 🚀 Starting Unified Trading Bot Web Interface
+2025-10-29 19:52:11,296 - INFO -    Oanda: Forex Trading
+2025-10-29 19:52:11,296 - INFO -    Kraken: Crypto Doubling Strategy
+2025-10-29 19:52:11,296 - INFO - Starting Oanda forex bot loop...
+2025-10-29 19:52:11,296 - INFO - Oanda bot started successfully
+2025-10-29 19:52:11,298 - INFO - Starting Kraken crypto doubling bot loop...
+2025-10-29 19:52:11,298 - INFO - Kraken bot started successfully
+2025-10-29 19:52:11,298 - INFO - Both trading bots started successfully
+2025-10-29 19:52:11,298 - INFO - 🌐 Web interface available at: http://localhost:8080
+2025-10-29 19:52:11,298 - INFO - 📊 Endpoints:
+2025-10-29 19:52:11,298 - INFO -    /status - Combined bot status
+2025-10-29 19:52:11,298 - INFO -    /config - Platform configurations
+2025-10-29 19:52:11,298 - INFO -    /liquidate/xlm - Liquidate XLM holdings
+2025-10-29 19:52:11,683 - INFO - Account connected. Balance: €3127.70
+2025-10-29 19:52:11,684 - INFO - Starting trading cycle...
+2025-10-29 19:52:11,927 - INFO - Kraken portfolio: €85.79 total value
+2025-10-29 19:52:11,928 - INFO - Auto-liquidating 300.00 XLM...
+2025-10-29 19:52:12,603 - INFO - XLM liquidation successful!
+2025-10-29 19:52:13,769 - INFO - No trading opportunities found
+2025-10-29 19:52:13,770 - INFO - Daily Progress: €0.00/100.00 (0.0%) - 10 trades remaining
+2025-10-29 19:52:14,367 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:8080
+ * Running on http://10.76.38.227:8080
+2025-10-29 19:52:14,367 - INFO - [33mPress CTRL+C to quit[0m
+2025-10-29 19:52:22,609 - INFO - Kraken trading cycle #1
+2025-10-29 19:52:22,879 - INFO - Kraken strategy executed: 3 opportunities
+2025-10-29 19:57:14,811 - INFO - Starting trading cycle...
+2025-10-29 19:57:16,898 - INFO - No trading opportunities found
+2025-10-29 19:57:16,898 - INFO - Daily Progress: €0.00/100.00 (0.0%) - 10 trades remaining
+2025-10-29 20:02:17,913 - INFO - Starting trading cycle...
+2025-10-29 20:02:20,144 - INFO - No trading opportunities found
+2025-10-29 20:02:20,144 - INFO - Daily Progress: €0.00/100.00 (0.0%) - 10 trades remaining
+2025-10-29 20:02:24,928 - INFO - Kraken trading cycle #2
+2025-10-29 20:02:25,325 - INFO - Kraken strategy executed: 3 opportunities
+2025-10-29 20:07:21,945 - INFO - Starting trading cycle...
+2025-10-29 20:07:24,670 - INFO - No trading opportunities found
+2025-10-29 20:07:24,670 - INFO - Daily Progress: €0.00/100.00 (0.0%) - 10 trades remaining
+2025-10-29 20:12:26,712 - INFO - Starting trading cycle...
+2025-10-29 20:12:28,534 - INFO - No trading opportunities found
+2025-10-29 20:12:28,534 - INFO - Daily Progress: €0.00/100.00 (0.0%) - 10 trades remaining
+2025-10-29 20:12:29,075 - INFO - Kraken trading cycle #3
+2025-10-29 20:12:29,354 - INFO - Kraken strategy executed: 3 opportunities
+2025-10-29 20:17:30,561 - INFO - Starting trading cycle...
+2025-10-29 20:17:32,267 - INFO - No trading opportunities found
+2025-10-29 20:17:32,267 - INFO - Daily Progress: €0.00/100.00 (0.0%) - 10 trades remaining
+2025-10-29 20:22:33,445 - INFO - Kraken trading cycle #4
+2025-10-29 20:22:33,778 - INFO - Kraken strategy executed: 3 opportunities
+2025-10-29 20:22:34,255 - INFO - Starting trading cycle...
+2025-10-29 20:22:36,909 - INFO - No trading opportunities found
+2025-10-29 20:22:36,910 - INFO - Daily Progress: €0.00/100.00 (0.0%) - 10 trades remaining
+2025-10-29 20:27:38,971 - INFO - Starting trading cycle...
+2025-10-29 20:27:41,621 - INFO - No trading opportunities found
+2025-10-29 20:27:41,622 - INFO - Daily Progress: €0.00/100.00 (0.0%) - 10 trades remaining
+2025-10-29 20:32:37,766 - INFO - Kraken trading cycle #5
+2025-10-29 20:32:38,053 - INFO - Kraken strategy executed: 3 opportunities
+2025-10-29 20:32:43,621 - INFO - Starting trading cycle...
+2025-10-29 20:32:45,234 - INFO - No trading opportunities found
+2025-10-29 20:32:45,234 - INFO - Daily Progress: €0.00/100.00 (0.0%) - 10 trades remaining
+2025-10-29 20:37:47,209 - INFO - Starting trading cycle...
+2025-10-29 20:37:48,844 - INFO - No trading opportunities found
+2025-10-29 20:37:48,845 - INFO - Daily Progress: €0.00/100.00 (0.0%) - 10 trades remaining
+2025-10-29 20:42:42,058 - INFO - Kraken trading cycle #6
+2025-10-29 20:42:42,370 - INFO - Kraken strategy executed: 3 opportunities
+2025-10-29 20:42:50,847 - INFO - Starting trading cycle...
+2025-10-29 20:42:53,509 - INFO - No trading opportunities found
+2025-10-29 20:42:53,509 - INFO - Daily Progress: €0.00/100.00 (0.0%) - 10 trades remaining
+2025-10-29 20:47:55,489 - INFO - Starting trading cycle...
+2025-10-29 20:47:57,869 - INFO - No trading opportunities found
+2025-10-29 20:47:57,869 - INFO - Daily Progress: €0.00/100.00 (0.0%) - 10 trades remaining
+2025-10-29 20:52:46,399 - INFO - Kraken trading cycle #7
+2025-10-29 20:52:46,718 - INFO - Kraken strategy executed: 3 opportunities
+2025-10-29 20:52:59,919 - INFO - Starting trading cycle...
+2025-10-29 20:53:01,552 - INFO - No trading opportunities found
+2025-10-29 20:53:01,553 - INFO - Daily Progress: €0.00/100.00 (0.0%) - 10 trades remaining
+2025-10-29 20:58:03,463 - INFO - Starting trading cycle...
+2025-10-29 20:58:05,508 - INFO - No trading opportunities found
+2025-10-29 20:58:05,508 - INFO - Daily Progress: €0.00/100.00 (0.0%) - 10 trades remaining
+2025-10-29 21:02:50,763 - INFO - Kraken trading cycle #8
+2025-10-29 21:02:51,076 - INFO - Kraken strategy executed: 3 opportunities
+2025-10-29 21:03:07,479 - INFO - Starting trading cycle...
+2025-10-29 21:03:10,018 - INFO - No trading opportunities found
+2025-10-29 21:03:10,019 - INFO - Daily Progress: €0.00/100.00 (0.0%) - 10 trades remaining
+2025-10-29 21:08:11,962 - INFO - Starting trading cycle...
+2025-10-29 21:08:13,625 - INFO - No trading opportunities found
+2025-10-29 21:08:13,626 - INFO - Daily Progress: €0.00/100.00 (0.0%) - 10 trades remaining
+2025-10-29 21:12:55,079 - INFO - Kraken trading cycle #9
+2025-10-29 21:12:55,487 - INFO - Kraken strategy executed: 3 opportunities
+2025-10-29 21:13:15,499 - INFO - Starting trading cycle...
+2025-10-29 21:13:17,444 - INFO - No trading opportunities found
+2025-10-29 21:13:17,444 - INFO - Daily Progress: €0.00/100.00 (0.0%) - 10 trades remaining
+2025-10-29 21:14:34,641 - INFO - 🚀 Starting Unified Trading Bot Web Interface
+2025-10-29 21:14:34,641 - INFO -    Oanda: Forex Trading
+2025-10-29 21:14:34,641 - INFO -    Kraken: Crypto Doubling Strategy
+2025-10-29 21:14:34,641 - INFO - Starting Oanda forex bot loop...
+2025-10-29 21:14:34,641 - INFO - Oanda bot started successfully
+2025-10-29 21:14:34,642 - INFO - Starting Kraken crypto doubling bot loop...
+2025-10-29 21:14:34,642 - INFO - Kraken bot started successfully
+2025-10-29 21:14:34,643 - INFO - Both trading bots started successfully
+2025-10-29 21:14:34,643 - INFO - 🌐 Web interface available at: http://localhost:8080
+2025-10-29 21:14:34,643 - INFO - 📊 Endpoints:
+2025-10-29 21:14:34,643 - INFO -    /status - Combined bot status
+2025-10-29 21:14:34,643 - INFO -    /config - Platform configurations
+2025-10-29 21:14:34,643 - INFO -    /liquidate/xlm - Liquidate XLM holdings
+2025-10-29 21:14:34,906 - INFO - Kraken portfolio: €26.81 total value
+2025-10-29 21:14:34,906 - INFO - Kraken trading cycle #1
+2025-10-29 21:14:34,956 - INFO - Account connected. Balance: €3127.70
+2025-10-29 21:14:34,957 - INFO - Starting trading cycle...
+2025-10-29 21:14:35,147 - INFO - Kraken strategy executed: 3 opportunities
+2025-10-29 21:14:37,354 - INFO - No trading opportunities found
+2025-10-29 21:14:37,354 - INFO - Daily Progress: €0.00/100.00 (0.0%) - 10 trades remaining
+2025-10-29 21:14:37,476 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:8080
+ * Running on http://10.76.38.227:8080
+2025-10-29 21:14:37,476 - INFO - [33mPress CTRL+C to quit[0m
+2025-10-29 21:16:16,790 - INFO - 127.0.0.1 - - [29/Oct/2025 21:16:16] "GET /status HTTP/1.1" 200 -
+2025-10-29 21:17:35,748 - INFO - Kraken trading cycle #2
+2025-10-29 21:17:35,989 - INFO - Kraken strategy executed: 3 opportunities
+2025-10-29 21:17:47,255 - INFO - 127.0.0.1 - - [29/Oct/2025 21:17:47] "GET /status HTTP/1.1" 200 -
+2025-10-29 21:17:50,281 - INFO - 127.0.0.1 - - [29/Oct/2025 21:17:50] "GET /status HTTP/1.1" 200 -
+2025-10-29 21:19:38,417 - INFO - Starting trading cycle...
+2025-10-29 21:19:41,123 - INFO - No trading opportunities found
+2025-10-29 21:19:41,123 - INFO - Daily Progress: €0.00/100.00 (0.0%) - 10 trades remaining
+2025-10-29 21:20:36,606 - INFO - Kraken trading cycle #3
+2025-10-29 21:20:36,859 - INFO - Kraken strategy executed: 3 opportunities
+2025-10-29 21:22:25,284 - INFO - 🚀 Starting Unified Trading Bot Web Interface
+2025-10-29 21:22:25,284 - INFO -    Oanda: Forex Trading
+2025-10-29 21:22:25,284 - INFO -    Kraken: Crypto Doubling Strategy
+2025-10-29 21:22:25,284 - INFO - Starting Oanda forex bot loop...
+2025-10-29 21:22:25,285 - INFO - Oanda bot started successfully
+2025-10-29 21:22:25,286 - INFO - Starting Kraken crypto doubling bot loop...
+2025-10-29 21:22:25,286 - INFO - Kraken bot started successfully
+2025-10-29 21:22:25,286 - INFO - Both trading bots started successfully
+2025-10-29 21:22:25,286 - INFO - 🌐 Web interface available at: http://localhost:8080
+2025-10-29 21:22:25,287 - INFO - 📊 Endpoints:
+2025-10-29 21:22:25,287 - INFO -    /status - Combined bot status
+2025-10-29 21:22:25,287 - INFO -    /config - Platform configurations
+2025-10-29 21:22:25,287 - INFO -    /liquidate/xlm - Liquidate XLM holdings
+2025-10-29 21:22:25,581 - INFO - Account connected. Balance: €3127.70
+2025-10-29 21:22:25,581 - INFO - Starting trading cycle...
+2025-10-29 21:22:25,742 - INFO - Kraken portfolio: €69.63 total value
+2025-10-29 21:22:25,743 - ERROR - Kraken bot initialization error: 'xlm_amount'
+2025-10-29 21:22:25,743 - INFO - Kraken crypto doubling bot loop stopped
+2025-10-29 21:22:27,203 - INFO - No trading opportunities found
+2025-10-29 21:22:27,204 - INFO - Daily Progress: €0.00/100.00 (0.0%) - 10 trades remaining
+2025-10-29 21:22:28,151 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:8080
+ * Running on http://10.76.38.227:8080
+2025-10-29 21:22:28,151 - INFO - [33mPress CTRL+C to quit[0m
+2025-10-29 21:23:51,398 - INFO - 🚀 Starting Unified Trading Bot Web Interface
+2025-10-29 21:23:51,398 - INFO -    Oanda: Forex Trading
+2025-10-29 21:23:51,398 - INFO -    Kraken: Crypto Doubling Strategy
+2025-10-29 21:23:51,398 - INFO - Starting Oanda forex bot loop...
+2025-10-29 21:23:51,398 - INFO - Oanda bot started successfully
+2025-10-29 21:23:51,399 - INFO - Starting Kraken crypto doubling bot loop...
+2025-10-29 21:23:51,399 - INFO - Kraken bot started successfully
+2025-10-29 21:23:51,400 - INFO - Both trading bots started successfully
+2025-10-29 21:23:51,400 - INFO - 🌐 Web interface available at: http://localhost:8080
+2025-10-29 21:23:51,400 - INFO - 📊 Endpoints:
+2025-10-29 21:23:51,400 - INFO -    /status - Combined bot status
+2025-10-29 21:23:51,400 - INFO -    /config - Platform configurations
+2025-10-29 21:23:51,400 - INFO -    /liquidate/xlm - Liquidate XLM holdings
+2025-10-29 21:23:51,764 - INFO - Account connected. Balance: €3127.70
+2025-10-29 21:23:51,765 - INFO - Starting trading cycle...
+2025-10-29 21:23:51,841 - INFO - Kraken portfolio: €69.74 total value
+2025-10-29 21:23:51,841 - INFO - XLM liquidation already completed
+2025-10-29 21:23:51,841 - INFO - Kraken trading cycle #1
+2025-10-29 21:23:51,841 - INFO - Executing aggressive trading cycle #1
+2025-10-29 21:23:52,265 - INFO - Kraken trades executed: 0
+2025-10-29 21:23:53,358 - INFO - No trading opportunities found
+2025-10-29 21:23:53,358 - INFO - Daily Progress: €0.00/100.00 (0.0%) - 10 trades remaining
+2025-10-29 21:23:54,727 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:8080
+ * Running on http://10.76.38.227:8080
+2025-10-29 21:23:54,727 - INFO - [33mPress CTRL+C to quit[0m
+2025-10-29 21:26:27,453 - INFO - 🚀 Starting Unified Trading Bot Web Interface
+2025-10-29 21:26:27,453 - INFO -    Oanda: Forex Trading
+2025-10-29 21:26:27,453 - INFO -    Kraken: Crypto Doubling Strategy
+2025-10-29 21:26:27,453 - INFO - Starting Oanda forex bot loop...
+2025-10-29 21:26:27,453 - INFO - Oanda bot started successfully
+2025-10-29 21:26:27,455 - INFO - Starting Kraken crypto doubling bot loop...
+2025-10-29 21:26:27,455 - INFO - Kraken bot started successfully
+2025-10-29 21:26:27,455 - INFO - Both trading bots started successfully
+2025-10-29 21:26:27,455 - INFO - 🌐 Web interface available at: http://localhost:8080
+2025-10-29 21:26:27,455 - INFO - 📊 Endpoints:
+2025-10-29 21:26:27,455 - INFO -    /status - Combined bot status
+2025-10-29 21:26:27,455 - INFO -    /config - Platform configurations
+2025-10-29 21:26:27,455 - INFO -    /liquidate/xlm - Liquidate XLM holdings
+2025-10-29 21:26:27,763 - INFO - Account connected. Balance: €3127.70
+2025-10-29 21:26:27,764 - INFO - Starting trading cycle...
+2025-10-29 21:26:28,243 - INFO - Kraken portfolio: €85.94 total value
+2025-10-29 21:26:28,243 - INFO - XLM liquidation already completed
+2025-10-29 21:26:28,243 - INFO - Kraken trading cycle #1
+2025-10-29 21:26:28,243 - INFO - Executing aggressive trading cycle #1
+2025-10-29 21:26:29,270 - INFO - Kraken trades executed: 1
+2025-10-29 21:26:29,271 - INFO -   SELL XBTEUR: €14.78 - Order: OTTU2K-RXGSA-XEWJUO
+2025-10-29 21:26:29,398 - INFO - No trading opportunities found
+2025-10-29 21:26:29,398 - INFO - Daily Progress: €0.00/100.00 (0.0%) - 10 trades remaining
+2025-10-29 21:26:30,462 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:8080
+ * Running on http://10.76.38.227:8080
+2025-10-29 21:26:30,463 - INFO - [33mPress CTRL+C to quit[0m
+2025-10-29 21:29:16,355 - INFO - 🚀 Starting Unified Trading Bot Web Interface
+2025-10-29 21:29:16,355 - INFO -    Oanda: Forex Trading
+2025-10-29 21:29:16,355 - INFO -    Kraken: Crypto Doubling Strategy
+2025-10-29 21:29:16,355 - INFO - Starting Oanda forex bot loop...
+2025-10-29 21:29:16,355 - INFO - Oanda bot started successfully
+2025-10-29 21:29:16,356 - INFO - Starting Kraken crypto doubling bot loop...
+2025-10-29 21:29:16,356 - INFO - Kraken bot started successfully
+2025-10-29 21:29:16,356 - INFO - Both trading bots started successfully
+2025-10-29 21:29:16,356 - INFO - 🌐 Web interface available at: http://localhost:8080
+2025-10-29 21:29:16,356 - INFO - 📊 Endpoints:
+2025-10-29 21:29:16,356 - INFO -    /status - Combined bot status
+2025-10-29 21:29:16,357 - INFO -    /config - Platform configurations
+2025-10-29 21:29:16,357 - INFO -    /liquidate/xlm - Liquidate XLM holdings
+2025-10-29 21:29:16,733 - INFO - Account connected. Balance: €3127.70
+2025-10-29 21:29:16,734 - INFO - Starting trading cycle...
+2025-10-29 21:29:17,435 - INFO - Kraken portfolio: €85.87 total value
+2025-10-29 21:29:17,435 - INFO - XLM liquidation already completed
+2025-10-29 21:29:17,435 - INFO - Kraken trading cycle #1
+2025-10-29 21:29:17,435 - INFO - Executing aggressive trading cycle #1
+2025-10-29 21:29:18,319 - INFO - No trading opportunities found
+2025-10-29 21:29:18,319 - INFO - Daily Progress: €0.00/100.00 (0.0%) - 10 trades remaining
+2025-10-29 21:29:18,374 - INFO - Kraken trades executed: 0
+2025-10-29 21:29:19,253 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:8080
+ * Running on http://10.76.38.227:8080
+2025-10-29 21:29:19,253 - INFO - [33mPress CTRL+C to quit[0m
+2025-10-29 21:32:18,971 - INFO - Kraken trading cycle #2
+2025-10-29 21:32:18,976 - INFO - Executing aggressive trading cycle #2
+2025-10-29 21:32:20,039 - INFO - Kraken trades executed: 0
+2025-10-29 21:32:36,840 - INFO - 🚀 Starting Unified Trading Bot Web Interface
+2025-10-29 21:32:36,840 - INFO -    Oanda: Forex Trading
+2025-10-29 21:32:36,840 - INFO -    Kraken: Crypto Doubling Strategy
+2025-10-29 21:32:36,840 - INFO - Starting Oanda forex bot loop...
+2025-10-29 21:32:36,840 - INFO - Oanda bot started successfully
+2025-10-29 21:32:36,841 - INFO - Starting Kraken crypto doubling bot loop...
+2025-10-29 21:32:36,842 - INFO - Kraken bot started successfully
+2025-10-29 21:32:36,842 - INFO - Both trading bots started successfully
+2025-10-29 21:32:36,842 - INFO - 🌐 Web interface available at: http://localhost:8080
+2025-10-29 21:32:36,842 - INFO - 📊 Endpoints:
+2025-10-29 21:32:36,842 - INFO -    /status - Combined bot status
+2025-10-29 21:32:36,842 - INFO -    /config - Platform configurations
+2025-10-29 21:32:36,842 - INFO -    /liquidate/xlm - Liquidate XLM holdings
+2025-10-29 21:32:37,141 - INFO - Account connected. Balance: €3127.70
+2025-10-29 21:32:37,142 - INFO - Starting trading cycle...
+2025-10-29 21:32:37,668 - INFO - Kraken portfolio: €85.85 total value
+2025-10-29 21:32:37,668 - INFO - XLM liquidation already completed
+2025-10-29 21:32:37,668 - INFO - Kraken trading cycle #1
+2025-10-29 21:32:37,668 - INFO - Executing aggressive trading cycle #1
+2025-10-29 21:32:38,658 - INFO - Kraken trades executed: 0
+2025-10-29 21:32:39,502 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:8080
+ * Running on http://10.76.38.227:8080
+2025-10-29 21:32:39,502 - INFO - [33mPress CTRL+C to quit[0m
+2025-10-29 21:32:39,619 - INFO - No trading opportunities found
+2025-10-29 21:32:39,619 - INFO - Daily Progress: €0.00/100.00 (0.0%) - 10 trades remaining
+2025-10-29 21:35:39,267 - INFO - Kraken trading cycle #2
+2025-10-29 21:35:39,270 - INFO - Executing aggressive trading cycle #2
+2025-10-29 21:35:40,384 - INFO - Kraken trades executed: 1
+2025-10-29 21:35:40,384 - INFO -   SELL XBTEUR: €8.87 - Order: OX7WYP-O3KPK-FJJSTA
+2025-10-29 21:35:58,734 - INFO - 🚀 Starting Unified Trading Bot Web Interface
+2025-10-29 21:35:58,735 - INFO -    Oanda: Forex Trading
+2025-10-29 21:35:58,735 - INFO -    Kraken: Crypto Doubling Strategy
+2025-10-29 21:35:58,735 - INFO - Starting Oanda forex bot loop...
+2025-10-29 21:35:58,735 - INFO - Oanda bot started successfully
+2025-10-29 21:35:58,736 - INFO - Starting Kraken crypto doubling bot loop...
+2025-10-29 21:35:58,736 - INFO - Kraken bot started successfully
+2025-10-29 21:35:58,736 - INFO - Both trading bots started successfully
+2025-10-29 21:35:58,736 - INFO - 🌐 Web interface available at: http://localhost:8080
+2025-10-29 21:35:58,736 - INFO - 📊 Endpoints:
+2025-10-29 21:35:58,736 - INFO -    /status - Combined bot status
+2025-10-29 21:35:58,736 - INFO -    /config - Platform configurations
+2025-10-29 21:35:58,736 - INFO -    /liquidate/xlm - Liquidate XLM holdings
+2025-10-29 21:35:59,612 - INFO - Account connected. Balance: €3127.70
+2025-10-29 21:35:59,613 - INFO - Starting trading cycle...
+2025-10-29 21:35:59,699 - INFO - Kraken portfolio: €85.74 total value
+2025-10-29 21:35:59,700 - INFO - XLM liquidation already completed
+2025-10-29 21:35:59,700 - INFO - Kraken trading cycle #1
+2025-10-29 21:35:59,700 - INFO - Executing aggressive trading cycle #1
+2025-10-29 21:36:01,755 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:8080
+ * Running on http://10.76.38.227:8080
+2025-10-29 21:36:01,755 - INFO - [33mPress CTRL+C to quit[0m
+2025-10-29 21:36:01,809 - INFO - No trading opportunities found
+2025-10-29 21:36:01,809 - INFO - Daily Progress: €0.00/100.00 (0.0%) - 10 trades remaining
+2025-10-29 21:36:01,827 - INFO - Kraken trades executed: 1
+2025-10-29 21:36:01,827 - INFO -   BUY ETHEUR: €7.68 - Order: OOHZH5-SJEVB-M4UIMZ
+2025-10-29 21:38:31,512 - INFO - 🚀 Starting Unified Trading Bot Web Interface
+2025-10-29 21:38:31,512 - INFO -    Oanda: Forex Trading
+2025-10-29 21:38:31,512 - INFO -    Kraken: Crypto Doubling Strategy
+2025-10-29 21:38:31,512 - INFO - Starting Oanda forex bot loop...
+2025-10-29 21:38:31,512 - INFO - Oanda bot started successfully
+2025-10-29 21:38:31,513 - INFO - Starting Kraken crypto doubling bot loop...
+2025-10-29 21:38:31,513 - INFO - Kraken bot started successfully
+2025-10-29 21:38:31,514 - INFO - Both trading bots started successfully
+2025-10-29 21:38:31,514 - INFO - 🌐 Web interface available at: http://localhost:8080
+2025-10-29 21:38:31,514 - INFO - 📊 Endpoints:
+2025-10-29 21:38:31,514 - INFO -    /status - Combined bot status
+2025-10-29 21:38:31,514 - INFO -    /config - Platform configurations
+2025-10-29 21:38:31,514 - INFO -    /liquidate/xlm - Liquidate XLM holdings
+2025-10-29 21:38:31,806 - INFO - Account connected. Balance: €3127.70
+2025-10-29 21:38:31,806 - INFO - Starting trading cycle...
+2025-10-29 21:38:32,336 - INFO - Kraken portfolio: €85.73 total value
+2025-10-29 21:38:32,337 - INFO - XLM liquidation already completed
+2025-10-29 21:38:32,337 - INFO - Kraken trading cycle #1
+2025-10-29 21:38:32,337 - INFO - Executing aggressive trading cycle #1
+2025-10-29 21:38:33,377 - INFO - No trading opportunities found
+2025-10-29 21:38:33,378 - INFO - Daily Progress: €0.00/100.00 (0.0%) - 10 trades remaining
+2025-10-29 21:38:33,434 - INFO - Kraken trades executed: 1
+2025-10-29 21:38:33,434 - INFO -   SELL ETHEUR: €9.90 - Order: O5N322-OGIGF-JTH4IJ
+2025-10-29 21:38:34,173 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:8080
+ * Running on http://10.76.38.227:8080
+2025-10-29 21:38:34,173 - INFO - [33mPress CTRL+C to quit[0m
+2025-10-29 21:41:34,062 - INFO - Kraken trading cycle #2
+2025-10-29 21:41:34,064 - INFO - Executing aggressive trading cycle #2
+2025-10-29 21:41:35,484 - INFO - Kraken trades executed: 1
+2025-10-29 21:41:35,485 - INFO -   BUY ADAEUR: €9.02 - Order: OVUK3P-FNY37-YQKTN4
+2025-10-29 21:43:34,465 - INFO - Starting trading cycle...
+2025-10-29 21:43:36,044 - INFO - No trading opportunities found
+2025-10-29 21:43:36,045 - INFO - Daily Progress: €0.00/100.00 (0.0%) - 10 trades remaining
+2025-10-29 21:44:36,084 - INFO - Kraken trading cycle #3
+2025-10-29 21:44:36,087 - INFO - Executing aggressive trading cycle #3
+2025-10-29 21:44:37,170 - INFO - Kraken trades executed: 1
+2025-10-29 21:44:37,171 - INFO -   SELL ETHEUR: €7.92 - Order: OT6D4D-5MNJJ-GYWSVH
+2025-10-29 21:47:37,767 - INFO - Kraken trading cycle #4
+2025-10-29 21:47:37,769 - INFO - Executing aggressive trading cycle #4
+2025-10-29 21:47:39,084 - INFO - Kraken trades executed: 1
+2025-10-29 21:47:39,084 - INFO -   BUY ADAEUR: €8.03 - Order: OPQS43-IXDGU-7NGW7R
+2025-10-29 21:48:37,043 - INFO - Starting trading cycle...
+2025-10-29 21:48:39,784 - INFO - No trading opportunities found
+2025-10-29 21:48:39,784 - INFO - Daily Progress: €0.00/100.00 (0.0%) - 10 trades remaining
+2025-10-29 21:50:39,747 - INFO - Kraken trading cycle #5
+2025-10-29 21:50:39,749 - INFO - Executing aggressive trading cycle #5
+2025-10-29 21:50:40,937 - INFO - Kraken trades executed: 1
+2025-10-29 21:50:40,937 - INFO -   BUY ADAEUR: €7.18 - Order: OOW3LA-EMTJ6-DDB5F7
+2025-10-29 21:50:46,227 - INFO - 🚀 Starting Unified Trading Bot Web Interface
+2025-10-29 21:50:46,227 - INFO -    Oanda: Forex Trading
+2025-10-29 21:50:46,227 - INFO -    Kraken: Crypto Doubling Strategy
+2025-10-29 21:50:46,227 - INFO - Starting Oanda forex bot loop...
+2025-10-29 21:50:46,227 - INFO - Oanda bot started successfully
+2025-10-29 21:50:46,229 - INFO - Starting Kraken crypto doubling bot loop...
+2025-10-29 21:50:46,229 - INFO - Kraken bot started successfully
+2025-10-29 21:50:46,229 - INFO - Both trading bots started successfully
+2025-10-29 21:50:46,229 - INFO - 🌐 Web interface available at: http://localhost:8080
+2025-10-29 21:50:46,229 - INFO - 📊 Endpoints:
+2025-10-29 21:50:46,229 - INFO -    /status - Combined bot status
+2025-10-29 21:50:46,229 - INFO -    /config - Platform configurations
+2025-10-29 21:50:46,229 - INFO -    /liquidate/xlm - Liquidate XLM holdings
+2025-10-29 21:50:46,584 - INFO - Account connected. Balance: €3127.70
+2025-10-29 21:50:46,584 - INFO - Starting trading cycle...
+2025-10-29 21:50:47,290 - INFO - Kraken portfolio: €85.66 total value
+2025-10-29 21:50:47,290 - INFO - XLM liquidation already completed
+2025-10-29 21:50:47,290 - INFO - Kraken trading cycle #1
+2025-10-29 21:50:47,290 - INFO - Executing aggressive trading cycle #1
+2025-10-29 21:50:48,114 - INFO - No trading opportunities found
+2025-10-29 21:50:48,115 - INFO - Daily Progress: €0.00/100.00 (0.0%) - 10 trades remaining
+2025-10-29 21:50:48,671 - INFO - Kraken trades executed: 1
+2025-10-29 21:50:48,671 - INFO -   SELL ETHEUR: €6.35 - Order: OL24YR-CKFYI-VJ5EYM
+2025-10-29 21:50:49,457 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:8080
+ * Running on http://10.76.38.227:8080
+2025-10-29 21:50:49,457 - INFO - [33mPress CTRL+C to quit[0m
+2025-10-29 21:53:49,224 - INFO - Kraken trading cycle #2
+2025-10-29 21:53:49,227 - INFO - Executing aggressive trading cycle #2
+2025-10-29 21:53:50,926 - INFO - Kraken trades executed: 1
+2025-10-29 21:53:50,926 - INFO -   BUY ETHEUR: €6.77 - Order: OTGCHA-VE4GB-EAQVUI
+2025-10-29 21:55:49,122 - INFO - Starting trading cycle...
+2025-10-29 21:55:51,722 - INFO - No trading opportunities found
+2025-10-29 21:55:51,722 - INFO - Daily Progress: €0.00/100.00 (0.0%) - 10 trades remaining
+2025-10-29 21:56:51,546 - INFO - Kraken trading cycle #3
+2025-10-29 21:56:51,549 - INFO - Executing aggressive trading cycle #3
+2025-10-29 21:56:52,996 - INFO - Kraken trades executed: 1
+2025-10-29 21:56:52,997 - INFO -   SELL ETHEUR: €6.45 - Order: OVOSOZ-ZYFYM-COCDLE
+2025-10-29 21:59:53,594 - INFO - Kraken trading cycle #4
+2025-10-29 21:59:53,596 - INFO - Executing aggressive trading cycle #4
+2025-10-29 21:59:55,183 - INFO - Kraken trades executed: 1
+2025-10-29 21:59:55,184 - INFO -   BUY ETHEUR: €6.43 - Order: OKJCTZ-IBZUR-JPGT2M
+2025-10-29 22:00:52,755 - INFO - Starting trading cycle...
+2025-10-29 22:00:54,354 - INFO - No trading opportunities found
+2025-10-29 22:00:54,354 - INFO - Daily Progress: €0.00/100.00 (0.0%) - 10 trades remaining
+2025-10-29 22:01:33,511 - INFO - 🚀 Starting Unified Trading Bot Web Interface
+2025-10-29 22:01:33,511 - INFO -    Oanda: Forex Trading
+2025-10-29 22:01:33,512 - INFO -    Kraken: Crypto Doubling Strategy
+2025-10-29 22:01:33,512 - INFO - Starting Oanda forex bot loop...
+2025-10-29 22:01:33,512 - INFO - Oanda bot started successfully
+2025-10-29 22:01:33,513 - INFO - Starting Kraken crypto doubling bot loop...
+2025-10-29 22:01:33,513 - INFO - Kraken bot started successfully
+2025-10-29 22:01:33,514 - INFO - Both trading bots started successfully
+2025-10-29 22:01:33,514 - INFO - 🌐 Web interface available at: http://localhost:8080
+2025-10-29 22:01:33,514 - INFO - 📊 Endpoints:
+2025-10-29 22:01:33,514 - INFO -    /status - Combined bot status
+2025-10-29 22:01:33,514 - INFO -    /config - Platform configurations
+2025-10-29 22:01:33,514 - INFO -    /liquidate/xlm - Liquidate XLM holdings
+2025-10-29 22:01:33,803 - INFO - Account connected. Balance: €3127.70
+2025-10-29 22:01:33,804 - INFO - Starting trading cycle...
+2025-10-29 22:01:34,314 - INFO - Kraken portfolio: €85.51 total value
+2025-10-29 22:01:34,314 - INFO - XLM liquidation already completed
+2025-10-29 22:01:34,314 - INFO - Kraken trading cycle #1
+2025-10-29 22:01:34,315 - INFO - Executing aggressive trading cycle #1
+2025-10-29 22:01:35,229 - INFO - Kraken trades executed: 0
+2025-10-29 22:01:35,283 - INFO - No trading opportunities found
+2025-10-29 22:01:35,283 - INFO - Daily Progress: €0.00/100.00 (0.0%) - 10 trades remaining
+2025-10-29 22:01:36,353 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:8080
+ * Running on http://10.76.38.227:8080
+2025-10-29 22:01:36,353 - INFO - [33mPress CTRL+C to quit[0m
+2025-10-29 22:04:36,003 - INFO - Kraken trading cycle #2
+2025-10-29 22:04:36,016 - INFO - Executing aggressive trading cycle #2
+2025-10-29 22:04:37,087 - INFO - Kraken trades executed: 0
+2025-10-29 22:06:36,432 - INFO - Starting trading cycle...
+2025-10-29 22:06:38,997 - INFO - No trading opportunities found
+2025-10-29 22:06:38,998 - INFO - Daily Progress: €0.00/100.00 (0.0%) - 10 trades remaining
+2025-10-29 22:07:09,110 - INFO - 🚀 Starting Unified Trading Bot Web Interface
+2025-10-29 22:07:09,110 - INFO -    Oanda: Forex Trading
+2025-10-29 22:07:09,110 - INFO -    Kraken: Crypto Doubling Strategy
+2025-10-29 22:07:09,110 - INFO - Starting Oanda forex bot loop...
+2025-10-29 22:07:09,110 - INFO - Oanda bot started successfully
+2025-10-29 22:07:09,111 - INFO - Starting Kraken crypto doubling bot loop...
+2025-10-29 22:07:09,111 - INFO - Kraken bot started successfully
+2025-10-29 22:07:09,112 - INFO - Both trading bots started successfully
+2025-10-29 22:07:09,112 - INFO - 🌐 Web interface available at: http://localhost:8080
+2025-10-29 22:07:09,112 - INFO - 📊 Endpoints:
+2025-10-29 22:07:09,112 - INFO -    /status - Combined bot status
+2025-10-29 22:07:09,112 - INFO -    /config - Platform configurations
+2025-10-29 22:07:09,112 - INFO -    /liquidate/xlm - Liquidate XLM holdings
+2025-10-29 22:07:09,498 - INFO - Account connected. Balance: €3127.70
+2025-10-29 22:07:09,499 - INFO - 
+================================================================================
+2025-10-29 22:07:09,499 - INFO - 🔄 TRADING CYCLE STARTED - 2025-10-29 22:07:09
+2025-10-29 22:07:09,499 - INFO - ================================================================================
+2025-10-29 22:07:09,786 - INFO - 
+📊 NO OPEN POSITIONS TO MONITOR
+2025-10-29 22:07:09,786 - INFO - 
+🔍 SCANNING 4 CURRENCY PAIRS...
+2025-10-29 22:07:09,959 - INFO - Kraken portfolio: €85.50 total value
+2025-10-29 22:07:09,959 - INFO - XLM liquidation already completed
+2025-10-29 22:07:09,959 - INFO - Kraken trading cycle #1
+2025-10-29 22:07:09,960 - INFO - Executing aggressive trading cycle #1
+2025-10-29 22:07:10,085 - INFO - 
+📊 TECHNICAL ANALYSIS: EUR_USD @ 1.16006
+2025-10-29 22:07:10,086 - INFO -    📈 Market Metrics:
+2025-10-29 22:07:10,086 - INFO -      • MA Spread: 0.247%
+2025-10-29 22:07:10,086 - INFO -      • 5-Period Momentum: +0.01%
+2025-10-29 22:07:10,086 - INFO -      • Volatility: 0.060%
+2025-10-29 22:07:10,086 - INFO -      • Volume Ratio: 0.3x
+2025-10-29 22:07:10,086 - INFO -    🔍 Detailed Analysis:
+2025-10-29 22:07:10,087 - INFO -      • SMA(10) < SMA(20) by 0.247% - Bearish trend
+2025-10-29 22:07:10,087 - INFO -      • Price +0.051% from SMA(10) - Strong momentum
+2025-10-29 22:07:10,087 - INFO -      • RSI 27.7 - OVERSOLD (Buy pressure expected)
+2025-10-29 22:07:10,087 - INFO -      • Volume 0.3x average - LOW INTEREST
+2025-10-29 22:07:10,087 - INFO -      • 5-candle momentum: +0.01% - Sideways movement
+2025-10-29 22:07:10,087 - INFO -      • Volatility: 0.060% - Normal conditions
+2025-10-29 22:07:10,087 - INFO -      • ❌ NO SIGNAL: RSI oversold, Weak momentum
+2025-10-29 22:07:10,087 - INFO -    ⚪ DECISION: HOLD (50.0% confidence)
+2025-10-29 22:07:10,087 - INFO - ------------------------------------------------------------
+2025-10-29 22:07:10,400 - INFO - 
+📊 TECHNICAL ANALYSIS: GBP_USD @ 1.31944
+2025-10-29 22:07:10,400 - INFO -    📈 Market Metrics:
+2025-10-29 22:07:10,400 - INFO -      • MA Spread: 0.186%
+2025-10-29 22:07:10,401 - INFO -      • 5-Period Momentum: +0.00%
+2025-10-29 22:07:10,401 - INFO -      • Volatility: 0.124%
+2025-10-29 22:07:10,401 - INFO -      • Volume Ratio: 0.4x
+2025-10-29 22:07:10,401 - INFO -    🔍 Detailed Analysis:
+2025-10-29 22:07:10,401 - INFO -      • SMA(10) < SMA(20) by 0.186% - Bearish trend
+2025-10-29 22:07:10,401 - INFO -      • Price +0.133% from SMA(10) - Strong momentum
+2025-10-29 22:07:10,401 - INFO -      • RSI 40.0 - NEUTRAL (No extreme conditions)
+2025-10-29 22:07:10,401 - INFO -      • Volume 0.4x average - LOW INTEREST
+2025-10-29 22:07:10,401 - INFO -      • 5-candle momentum: +0.00% - Sideways movement
+2025-10-29 22:07:10,401 - INFO -      • Volatility: 0.124% - HIGH (Risky conditions)
+2025-10-29 22:07:10,402 - INFO -      • ❌ NO SIGNAL: Weak momentum
+2025-10-29 22:07:10,402 - INFO -    ⚪ DECISION: HOLD (35.0% confidence)
+2025-10-29 22:07:10,402 - INFO - ------------------------------------------------------------
+2025-10-29 22:07:10,718 - INFO - 
+📊 TECHNICAL ANALYSIS: USD_JPY @ 152.74000
+2025-10-29 22:07:10,718 - INFO -    📈 Market Metrics:
+2025-10-29 22:07:10,718 - INFO -      • MA Spread: 0.201%
+2025-10-29 22:07:10,718 - INFO -      • 5-Period Momentum: -0.05%
+2025-10-29 22:07:10,719 - INFO -      • Volatility: 0.058%
+2025-10-29 22:07:10,719 - INFO -      • Volume Ratio: 0.2x
+2025-10-29 22:07:10,719 - INFO -    🔍 Detailed Analysis:
+2025-10-29 22:07:10,719 - INFO -      • SMA(10) > SMA(20) by 0.201% - Bullish trend
+2025-10-29 22:07:10,720 - INFO -      • Price -0.058% from SMA(10) - Strong momentum
+2025-10-29 22:07:10,720 - INFO -      • RSI 69.6 - Moderate conditions
+2025-10-29 22:07:10,720 - INFO -      • Volume 0.2x average - LOW INTEREST
+2025-10-29 22:07:10,720 - INFO -      • 5-candle momentum: -0.05% - Sideways movement
+2025-10-29 22:07:10,720 - INFO -      • Volatility: 0.058% - Normal conditions
+2025-10-29 22:07:10,721 - INFO -      • ❌ NO SIGNAL: Mixed conditions
+2025-10-29 22:07:10,721 - INFO -    ⚪ DECISION: HOLD (35.0% confidence)
+2025-10-29 22:07:10,721 - INFO - ------------------------------------------------------------
+2025-10-29 22:07:10,828 - INFO - Kraken trades executed: 0
+2025-10-29 22:07:11,088 - INFO - 
+📊 TECHNICAL ANALYSIS: EUR_GBP @ 0.87922
+2025-10-29 22:07:11,088 - INFO -    📈 Market Metrics:
+2025-10-29 22:07:11,088 - INFO -      • MA Spread: 0.060%
+2025-10-29 22:07:11,088 - INFO -      • 5-Period Momentum: +0.01%
+2025-10-29 22:07:11,088 - INFO -      • Volatility: 0.090%
+2025-10-29 22:07:11,088 - INFO -      • Volume Ratio: 0.5x
+2025-10-29 22:07:11,089 - INFO -    🔍 Detailed Analysis:
+2025-10-29 22:07:11,089 - INFO -      • SMA(10) < SMA(20) by 0.060% - Bearish trend
+2025-10-29 22:07:11,089 - INFO -      • Price -0.080% from SMA(10) - Strong momentum
+2025-10-29 22:07:11,089 - INFO -      • RSI 28.5 - OVERSOLD (Buy pressure expected)
+2025-10-29 22:07:11,089 - INFO -      • Volume 0.5x average - LOW INTEREST
+2025-10-29 22:07:11,089 - INFO -      • 5-candle momentum: +0.01% - Sideways movement
+2025-10-29 22:07:11,089 - INFO -      • Volatility: 0.090% - Normal conditions
+2025-10-29 22:07:11,089 - INFO -      • ❌ NO SIGNAL: RSI oversold, Weak momentum
+2025-10-29 22:07:11,089 - INFO -    ⚪ DECISION: HOLD (50.0% confidence)
+2025-10-29 22:07:11,090 - INFO - ------------------------------------------------------------
+2025-10-29 22:07:11,090 - INFO - 
+❌ NO TRADING OPPORTUNITIES FOUND
+2025-10-29 22:07:11,090 - INFO -    All signals are HOLD or below 60% confidence threshold
+2025-10-29 22:07:11,090 - INFO - 
+📈 DAILY PROGRESS SUMMARY:
+2025-10-29 22:07:11,090 - INFO -    Profit: €0.00 / €100.00 target
+2025-10-29 22:07:11,090 - INFO -    Progress: 0.0%
+2025-10-29 22:07:11,090 - INFO -    Trades Remaining: 10
+2025-10-29 22:07:11,090 - INFO - 
+⏰ CYCLE COMPLETE - Next scan in 5 minutes...
+2025-10-29 22:07:11,090 - INFO - ================================================================================
+2025-10-29 22:07:11,848 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:8080
+ * Running on http://10.76.38.227:8080
+2025-10-29 22:07:11,848 - INFO - [33mPress CTRL+C to quit[0m
+2025-10-29 22:10:11,455 - INFO - Kraken trading cycle #2
+2025-10-29 22:10:11,457 - INFO - Executing aggressive trading cycle #2
+2025-10-29 22:10:12,365 - INFO - Kraken trades executed: 0
+2025-10-29 22:12:12,108 - INFO - 
+================================================================================
+2025-10-29 22:12:12,120 - INFO - 🔄 TRADING CYCLE STARTED - 2025-10-29 22:12:12
+2025-10-29 22:12:12,121 - INFO - ================================================================================
+2025-10-29 22:12:12,451 - INFO - 
+📊 NO OPEN POSITIONS TO MONITOR
+2025-10-29 22:12:12,451 - INFO - 
+🔍 SCANNING 4 CURRENCY PAIRS...
+2025-10-29 22:12:12,765 - INFO - 
+📊 TECHNICAL ANALYSIS: EUR_USD @ 1.16006
+2025-10-29 22:12:12,766 - INFO -    📈 Market Metrics:
+2025-10-29 22:12:12,766 - INFO -      • MA Spread: 0.247%
+2025-10-29 22:12:12,766 - INFO -      • 5-Period Momentum: +0.01%
+2025-10-29 22:12:12,766 - INFO -      • Volatility: 0.060%
+2025-10-29 22:12:12,767 - INFO -      • Volume Ratio: 0.3x
+2025-10-29 22:12:12,767 - INFO -    🔍 Detailed Analysis:
+2025-10-29 22:12:12,767 - INFO -      • SMA(10) < SMA(20) by 0.247% - Bearish trend
+2025-10-29 22:12:12,767 - INFO -      • Price +0.051% from SMA(10) - Strong momentum
+2025-10-29 22:12:12,767 - INFO -      • RSI 27.7 - OVERSOLD (Buy pressure expected)
+2025-10-29 22:12:12,767 - INFO -      • Volume 0.3x average - LOW INTEREST
+2025-10-29 22:12:12,767 - INFO -      • 5-candle momentum: +0.01% - Sideways movement
+2025-10-29 22:12:12,767 - INFO -      • Volatility: 0.060% - Normal conditions
+2025-10-29 22:12:12,767 - INFO -      • ❌ NO SIGNAL: RSI oversold, Weak momentum
+2025-10-29 22:12:12,768 - INFO -    ⚪ DECISION: HOLD (50.0% confidence)
+2025-10-29 22:12:12,768 - INFO - ------------------------------------------------------------
+2025-10-29 22:12:13,530 - INFO - 
+📊 TECHNICAL ANALYSIS: GBP_USD @ 1.31944
+2025-10-29 22:12:13,531 - INFO -    📈 Market Metrics:
+2025-10-29 22:12:13,531 - INFO -      • MA Spread: 0.186%
+2025-10-29 22:12:13,531 - INFO -      • 5-Period Momentum: +0.00%
+2025-10-29 22:12:13,531 - INFO -      • Volatility: 0.124%
+2025-10-29 22:12:13,531 - INFO -      • Volume Ratio: 0.4x
+2025-10-29 22:12:13,531 - INFO -    🔍 Detailed Analysis:
+2025-10-29 22:12:13,531 - INFO -      • SMA(10) < SMA(20) by 0.186% - Bearish trend
+2025-10-29 22:12:13,531 - INFO -      • Price +0.133% from SMA(10) - Strong momentum
+2025-10-29 22:12:13,531 - INFO -      • RSI 40.0 - NEUTRAL (No extreme conditions)
+2025-10-29 22:12:13,531 - INFO -      • Volume 0.4x average - LOW INTEREST
+2025-10-29 22:12:13,532 - INFO -      • 5-candle momentum: +0.00% - Sideways movement
+2025-10-29 22:12:13,532 - INFO -      • Volatility: 0.124% - HIGH (Risky conditions)
+2025-10-29 22:12:13,532 - INFO -      • ❌ NO SIGNAL: Weak momentum
+2025-10-29 22:12:13,532 - INFO -    ⚪ DECISION: HOLD (35.0% confidence)
+2025-10-29 22:12:13,532 - INFO - ------------------------------------------------------------
+2025-10-29 22:12:14,277 - INFO - 
+📊 TECHNICAL ANALYSIS: USD_JPY @ 152.74000
+2025-10-29 22:12:14,277 - INFO -    📈 Market Metrics:
+2025-10-29 22:12:14,277 - INFO -      • MA Spread: 0.201%
+2025-10-29 22:12:14,277 - INFO -      • 5-Period Momentum: -0.05%
+2025-10-29 22:12:14,277 - INFO -      • Volatility: 0.058%
+2025-10-29 22:12:14,277 - INFO -      • Volume Ratio: 0.2x
+2025-10-29 22:12:14,277 - INFO -    🔍 Detailed Analysis:
+2025-10-29 22:12:14,277 - INFO -      • SMA(10) > SMA(20) by 0.201% - Bullish trend
+2025-10-29 22:12:14,277 - INFO -      • Price -0.058% from SMA(10) - Strong momentum
+2025-10-29 22:12:14,277 - INFO -      • RSI 69.6 - Moderate conditions
+2025-10-29 22:12:14,277 - INFO -      • Volume 0.2x average - LOW INTEREST
+2025-10-29 22:12:14,277 - INFO -      • 5-candle momentum: -0.05% - Sideways movement
+2025-10-29 22:12:14,277 - INFO -      • Volatility: 0.058% - Normal conditions
+2025-10-29 22:12:14,278 - INFO -      • ❌ NO SIGNAL: Mixed conditions
+2025-10-29 22:12:14,278 - INFO -    ⚪ DECISION: HOLD (35.0% confidence)
+2025-10-29 22:12:14,278 - INFO - ------------------------------------------------------------
+2025-10-29 22:12:14,612 - INFO - 
+📊 TECHNICAL ANALYSIS: EUR_GBP @ 0.87922
+2025-10-29 22:12:14,613 - INFO -    📈 Market Metrics:
+2025-10-29 22:12:14,613 - INFO -      • MA Spread: 0.060%
+2025-10-29 22:12:14,613 - INFO -      • 5-Period Momentum: +0.01%
+2025-10-29 22:12:14,613 - INFO -      • Volatility: 0.090%
+2025-10-29 22:12:14,613 - INFO -      • Volume Ratio: 0.5x
+2025-10-29 22:12:14,613 - INFO -    🔍 Detailed Analysis:
+2025-10-29 22:12:14,613 - INFO -      • SMA(10) < SMA(20) by 0.060% - Bearish trend
+2025-10-29 22:12:14,613 - INFO -      • Price -0.080% from SMA(10) - Strong momentum
+2025-10-29 22:12:14,613 - INFO -      • RSI 28.5 - OVERSOLD (Buy pressure expected)
+2025-10-29 22:12:14,613 - INFO -      • Volume 0.5x average - LOW INTEREST
+2025-10-29 22:12:14,613 - INFO -      • 5-candle momentum: +0.01% - Sideways movement
+2025-10-29 22:12:14,613 - INFO -      • Volatility: 0.090% - Normal conditions
+2025-10-29 22:12:14,614 - INFO -      • ❌ NO SIGNAL: RSI oversold, Weak momentum
+2025-10-29 22:12:14,614 - INFO -    ⚪ DECISION: HOLD (50.0% confidence)
+2025-10-29 22:12:14,614 - INFO - ------------------------------------------------------------
+2025-10-29 22:12:14,614 - INFO - 
+❌ NO TRADING OPPORTUNITIES FOUND
+2025-10-29 22:12:14,614 - INFO -    All signals are HOLD or below 60% confidence threshold
+2025-10-29 22:12:14,614 - INFO - 
+📈 DAILY PROGRESS SUMMARY:
+2025-10-29 22:12:14,614 - INFO -    Profit: €0.00 / €100.00 target
+2025-10-29 22:12:14,614 - INFO -    Progress: 0.0%
+2025-10-29 22:12:14,614 - INFO -    Trades Remaining: 10
+2025-10-29 22:12:14,615 - INFO - 
+⏰ CYCLE COMPLETE - Next scan in 5 minutes...
+2025-10-29 22:12:14,615 - INFO - ================================================================================
+2025-10-29 22:13:12,992 - INFO - Kraken trading cycle #3
+2025-10-29 22:13:12,997 - INFO - Executing aggressive trading cycle #3
+2025-10-29 22:13:13,913 - INFO - Kraken trades executed: 0
